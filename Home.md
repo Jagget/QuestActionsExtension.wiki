@@ -1,1 +1,1 @@
-Welcome to the QuestActionsExtension wiki!
+# [[Standard DFU quest actions]]
